@@ -1,0 +1,4 @@
+# Only for train_networks.py. The versions on Kaggle were not recorded.
+torch
+timm
+medmnist>=3.0

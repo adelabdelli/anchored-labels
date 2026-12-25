@@ -1,0 +1,6 @@
+__pycache__/
+*.part
+/data/collab_cxr.txt.gz
+/data/haiid.csv
+/data/medmnist/
+/data/bank_new.npz
